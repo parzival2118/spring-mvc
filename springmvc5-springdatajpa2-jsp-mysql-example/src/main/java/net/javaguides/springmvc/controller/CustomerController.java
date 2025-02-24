@@ -30,7 +30,7 @@ public class CustomerController {
 	public String listCustomers(Model theModel) {
 		List<Customer> theCustomers = customerService.getCustomers();
 		theModel.addAttribute("customers", theCustomers);
-		return "list-customers";
+		return "list-customers.jsp";
 	}
 	
 	@GetMapping("/showForm")
@@ -43,14 +43,14 @@ public class CustomerController {
 	
 	@PostMapping("/saveCustomer")
 	public String saveCustomer(@ModelAttribute("customer") Customer theCustomer) {
-		customerService.saveCustomer(theCustomer);	
+		customerService.saveCustomer(theCustomer);
 		return "redirect:/customer/list";
 	}
 	
 	@GetMapping("/updateForm")
 	public String showFormForUpdate(@RequestParam("customerId") int theId,
 									Model theModel) throws ResourceNotFoundException {
-		Customer theCustomer = customerService.getCustomer(theId);	
+		Customer theCustomer = customerService.getCustomer(theId);
 		theModel.addAttribute("customer", theCustomer);
 		return "customer-form";
 	}
