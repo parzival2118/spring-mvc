@@ -5,7 +5,7 @@ import org.springframework.stereotype.Repository;
 
 import net.javaguides.springmvc.entity.Customer;
 
-@Repository("customerRepository")
+//@Repository("customerRepository")
 public interface CustomerRepository extends JpaRepository<Customer, Integer> {
 
 }
