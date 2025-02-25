@@ -1,9 +1,8 @@
 package net.javaguides.springmvc.helloworld.service;
 
 import lombok.RequiredArgsConstructor;
-import net.javaguides.springmvc.helloworld.dao.HelloWorldRepo;
+import net.javaguides.springmvc.helloworld.dao.wel.HelloWorldRepo;
 import net.javaguides.springmvc.helloworld.model.HelloWorld;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
