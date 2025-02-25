@@ -1,5 +1,8 @@
 net\javaguides\springmvc\helloworld\config\SpringMvcDispatcherServletInitializer.class
 net\javaguides\springmvc\helloworld\controller\HelloWorldController.class
-net\javaguides\springmvc\helloworld\dao\HelloWorldRepo.class
+net\javaguides\springmvc\helloworld\controller\HelloJpaController.class
 net\javaguides\springmvc\helloworld\config\AppConfig.class
+net\javaguides\springmvc\helloworld\service\HelloWorldService.class
+net\javaguides\springmvc\helloworld\dao\HelloWorldRepo.class
 net\javaguides\springmvc\helloworld\model\HelloWorld.class
+net\javaguides\springmvc\helloworld\service\HelloWorldServiceImpl.class

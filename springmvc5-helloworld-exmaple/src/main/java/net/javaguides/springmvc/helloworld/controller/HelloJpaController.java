@@ -1,5 +1,6 @@
 package net.javaguides.springmvc.helloworld.controller;
 
+import lombok.RequiredArgsConstructor;
 import net.javaguides.springmvc.helloworld.model.HelloWorld;
 import net.javaguides.springmvc.helloworld.service.HelloWorldService;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -14,9 +15,9 @@ import java.util.List;
 @Controller
 @RequestMapping("/wel")
 @Validated
+@RequiredArgsConstructor
 public class HelloJpaController {
-    @Autowired
-    private HelloWorldService helloWorldService;
+    private final HelloWorldService helloWorldService;
     @GetMapping("")
     public String getAllHellos(Model m){
         List<HelloWorld> allHellos=helloWorldService.getAllHello();
